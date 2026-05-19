@@ -111,5 +111,145 @@ function transformarNumero() {
 
     console.log("Valor final: " + numero);
 
-    alert("O valor final foi mostrado no console.");
+    alert("O resultado foi mostrado no console.");
+}
+
+
+
+function verificarLetra() {
+
+    let letra = prompt("Digite uma letra:").toLowerCase();
+
+    if (
+        letra === "a" ||
+        letra === "e" ||
+        letra === "i" ||
+        letra === "o" ||
+        letra === "u"
+    ) {
+
+        console.log("A letra digitada é uma vogal.");
+
+    } else {
+
+        console.log("A letra digitada é uma consoante.");
+    }
+
+    alert("O resultado foi mostrado no console.");
+}
+
+
+
+function picoleteria() {
+
+    let codigo = prompt(
+        "Digite o código do sabor:\n" +
+        "a - Chocolate\n" +
+        "b - Morango\n" +
+        "c - Creme\n" +
+        "d - Manga\n" +
+        "e - Melancia\n" +
+        "f - Vanilla Ice\n" +
+        "g - Céu Azul\n" +
+        "h - Brownie\n" +
+        "i - Hawaiano"
+    ).toLowerCase();
+
+    let sabor = "";
+    let preco = "";
+
+    switch (codigo) {
+
+        case "a":
+            sabor = "Chocolate";
+            preco = "R$ 1,50";
+            break;
+
+        case "b":
+            sabor = "Morango";
+            preco = "R$ 2,50";
+            break;
+
+        case "c":
+            sabor = "Creme";
+            preco = "R$ 2,50";
+            break;
+
+        case "d":
+            sabor = "Manga";
+            preco = "R$ 3,20";
+            break;
+
+        case "e":
+            sabor = "Melancia";
+            preco = "R$ 3,40";
+            break;
+
+        case "f":
+            sabor = "Vanilla Ice";
+            preco = "R$ 3,00";
+            break;
+
+        case "g":
+            sabor = "Céu Azul";
+            preco = "R$ 3,60";
+            break;
+
+        case "h":
+            sabor = "Brownie";
+            preco = "R$ 4,00";
+            break;
+
+        case "i":
+            sabor = "Hawaiano";
+            preco = "R$ 5,00";
+            break;
+
+        default:
+            alert("Código inválido.");
+            return;
+    }
+
+    alert("Sabor: " + sabor + "\nPreço: " + preco);
+}
+
+
+
+function operacoesVariaveis() {
+
+    let numero1 = Number(prompt("Digite o primeiro número inteiro:"));
+
+    let numero2 = Number(prompt("Digite o segundo número inteiro:"));
+
+    let diferenca = numero1 - numero2;
+
+    let soma = (numero1 * 2) + (numero2 * 3);
+
+    let multiplicacao = numero1 * numero2;
+
+    alert(
+        "Diferença entre os números: " + diferenca +
+        "\nDobro do primeiro + triplo do segundo: " + soma +
+        "\nMultiplicação dos números: " + multiplicacao
+    );
+}
+
+
+
+function ordenarDoisNumeros() {
+
+    let numero1 = Number(prompt("Digite o primeiro número:"));
+
+    let numero2 = Number(prompt("Digite o segundo número:"));
+
+    if (numero1 > numero2) {
+
+        console.log(numero1 + " , " + numero2);
+
+    } else {
+
+        console.log(numero2 + " , " + numero1);
+    }
+
+    alert("O resultado foi mostrado no console.");
 }
