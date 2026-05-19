@@ -253,3 +253,56 @@ function ordenarDoisNumeros() {
 
     alert("O resultado foi mostrado no console.");
 }
+
+
+
+function folhaPagamentoSimples() {
+
+    let nome = prompt("Digite o nome do funcionário:");
+
+    let salarioBruto = Number(prompt("Digite o salário bruto:"));
+
+    let desconto = salarioBruto * 0.08;
+
+    let salarioLiquido = salarioBruto - desconto;
+
+    alert(
+        "Funcionário: " + nome +
+        "\nSalário bruto: R$ " + salarioBruto.toFixed(2) +
+        "\nDesconto INSS: R$ " + desconto.toFixed(2) +
+        "\nSalário líquido: R$ " + salarioLiquido.toFixed(2)
+    );
+}
+
+
+
+function folhaPagamentoVariavel() {
+
+    let salario = Number(prompt("Digite o salário do funcionário:"));
+
+    let taxa = 0;
+
+    if (salario <= 1000) {
+
+        taxa = 8;
+
+    } else if (salario <= 1500) {
+
+        taxa = 8.5;
+
+    } else {
+
+        taxa = 9;
+    }
+
+    let desconto = salario * (taxa / 100);
+
+    let salarioLiquido = salario - desconto;
+
+    alert(
+        "Salário informado: R$ " + salario.toFixed(2) +
+        "\nTaxa aplicada: " + taxa + "%" +
+        "\nValor do desconto: R$ " + desconto.toFixed(2) +
+        "\nSalário líquido: R$ " + salarioLiquido.toFixed(2)
+    );
+}
