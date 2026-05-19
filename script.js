@@ -35,3 +35,47 @@ function contagemRegressiva() {
 
     alert("Lançamento realizado!");
 }
+
+
+
+
+
+function balancoFinanceiro() {
+
+    let ganhoAnual = 0;
+    let gastoAnual = 0;
+
+    for (let mes = 1; mes <= 12; mes++) {
+
+        let ganho = Number(prompt("Digite o ganho bruto do mês " + mes + ":"));
+
+        let gasto = Number(prompt("Digite o gasto do mês " + mes + ":"));
+
+        ganhoAnual += ganho;
+        gastoAnual += gasto;
+    }
+
+    let saldo = ganhoAnual - gastoAnual;
+
+    let resultado = "";
+
+    if (saldo > 0) {
+
+        resultado = "A empresa teve LUCRO.";
+
+    } else if (saldo < 0) {
+
+        resultado = "A empresa teve PREJUÍZO.";
+
+    } else {
+
+        resultado = "A empresa ficou no ZERO A ZERO.";
+    }
+
+    alert(
+        "Ganho bruto anual: R$ " + ganhoAnual +
+        "\nGasto anual: R$ " + gastoAnual +
+        "\nSaldo financeiro anual: R$ " + saldo +
+        "\n\n" + resultado
+    );
+}
