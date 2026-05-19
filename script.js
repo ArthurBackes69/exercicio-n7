@@ -1,5 +1,3 @@
-
-
 function iniciarPrograma() {
 
     let soma = 0;
@@ -24,8 +22,6 @@ function iniciarPrograma() {
 
 
 
-
-
 function contagemRegressiva() {
 
     for (let i = 10; i >= 0; i--) {
@@ -35,8 +31,6 @@ function contagemRegressiva() {
 
     alert("Lançamento realizado!");
 }
-
-
 
 
 
@@ -78,4 +72,44 @@ function balancoFinanceiro() {
         "\nSaldo financeiro anual: R$ " + saldo +
         "\n\n" + resultado
     );
+}
+
+
+
+function ordenarValores() {
+
+    let valores = [];
+
+    for (let i = 1; i <= 4; i++) {
+
+        let numero = Number(prompt("Digite o valor inteiro " + i + ":"));
+
+        valores.push(numero);
+    }
+
+    valores.sort(function(a, b) {
+        return b - a;
+    });
+
+    alert("Valores em ordem decrescente: " + valores.join(", "));
+}
+
+
+
+function transformarNumero() {
+
+    let numero = Number(prompt("Digite um número inteiro:"));
+
+    if (numero % 2 === 0) {
+
+        numero = numero + 1;
+
+    } else {
+
+        numero = numero - 1;
+    }
+
+    console.log("Valor final: " + numero);
+
+    alert("O valor final foi mostrado no console.");
 }
